@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "useDefineForClassFields": true,
+    "paths": {
+      "@grok-bot/design-system/styles/*": [
+        "./src/design-system/styles/*"
+      ],
+      "@grok-bot/design-system": [
+        "./src/design-system/index.ts"
+      ],
+      "@grok-bot/core": [
+        "./src/core/index.ts"
+      ],
+      "@grok-bot/desktop/App": [
+        "./src/desktop/DesktopApp.tsx"
+      ],
+      "@grok-bot/mobile/App": [
+        "./src/mobile/MobileApp.tsx"
+      ],
+      "@muse/design-system/styles/*": [
+        "./src/muse-design-system/styles/*"
+      ],
+      "@muse/design-system": [
+        "./src/muse-design-system/index.ts"
+      ],
+      "@muse/core": [
+        "./src/muse-core/index.ts"
+      ],
+      "@muse/desktop/App": [
+        "./src/muse-desktop/MuseDesktopApp.tsx"
+      ],
+      "@muse/mobile/App": [
+        "./src/muse-mobile/MuseMobileApp.tsx"
+      ]
+    }
+  },
+  "include": [
+    "src"
+  ]
+}
